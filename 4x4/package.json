@@ -1,0 +1,13 @@
+{
+  "name": "morskoy-boy-4",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Морской бой на четверых: hot-seat и онлайн по коду комнаты (Node.js + WebSocket, без зависимостей)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
